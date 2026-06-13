@@ -1,0 +1,6 @@
+{
+  "name": "TTS Tag Auto-Inserter",
+  "description": "Automatically adds mood and context tags like [description] or [sensory] to text for optimized Text-to-Speech output.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
